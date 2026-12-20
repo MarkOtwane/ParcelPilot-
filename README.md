@@ -1,9 +1,9 @@
-# 📦 ParcelPilot Courier System
+#  ParcelPilot Courier System
 
 ParcelPilot is a full-stack courier management platform built to streamline parcel delivery operations for individuals and administrators. Designed with modern web technologies, it provides a seamless user experience for managing parcel orders, real-time delivery tracking, and notifications.
 
 
-## 🚀 Project Overview
+##  Project Overview
 
 **ParcelPilot** offers a robust set of features to improve transparency, efficiency, and user engagement in courier services.
 It consists of:
@@ -13,9 +13,9 @@ It consists of:
 * A responsive frontend with maps, image uploads, and dynamic feedback.
 * A scalable backend supporting secure APIs, file handling, and background email/SMS services.
 
-## 🧩 Features
+##  Features
 
-### 👤 User Features
+###  User Features
 
 * **Secure Authentication:** Register and login with JWT-based auth.
 * **Parcel Dashboard:**
@@ -25,14 +25,14 @@ It consists of:
 * **Real-time Notifications:** Email and SMS alerts on parcel status changes (pending, in-transit, delivered).
 * **Welcome Email:** Automatically sent after successful registration.
 
-### 🛠️ Admin Features
+###  Admin Features
 
 * **Parcel Management:** Create and update parcel delivery orders.
 * **Status Control:** Change parcel delivery status with real-time notification triggers.
 * **User Oversight:** View all registered users and their parcels.
 * **Communication Control:** Manually trigger notifications if needed.
 
-### 🌍 General System Features
+###  General System Features
 
 * **Map Integration:** Google Maps API shows pickup and destination locations with markers.
 * **Image Uploads:** Integrated Cloudinary support for parcel-related media.
@@ -40,9 +40,9 @@ It consists of:
 * **Search & Pagination:** Efficient navigation through large data sets.
 * **Dynamic Notification Component:** Unified success/error feedback for a smooth UX.
 
-## 🧱 Tech Stack
+##  Tech Stack
 
-### 🔧 Backend
+###  Backend
 
 * **Framework:** NestJS
 * **Database:** PostgreSQL
@@ -54,7 +54,7 @@ It consists of:
 * **Cloud Storage:** Cloudinary
 * **Soft Delete Support:** Prisma-level logic for recoverable deletions
 
-### 🎨 Frontend
+###  Frontend
 
 * **Framework:** Angular
 * **Styling:** SCSS
@@ -66,7 +66,7 @@ It consists of:
 
 ---
 
-## 📁 Folder Structure
+##  Folder Structure
 
 ### Backend (`sendit-backend/`)
 
@@ -109,9 +109,9 @@ sendit-frontend/
 
 ---
 
-## 🛠️ Getting Started
+##  Getting Started
 
-### 🔑 Prerequisites
+###  Prerequisites
 
 * Node.js (LTS)
 * PostgreSQL
@@ -119,7 +119,7 @@ sendit-frontend/
 * NestJS CLI (`npm install -g @nestjs/cli`)
 
 
-## 📦 Backend Setup
+##  Backend Setup
 
 ```bash
 git clone <your-backend-repo-url> sendit-backend
@@ -158,7 +158,7 @@ npm run start:dev
 ```
 
 
-## 🌐 Frontend Setup
+##  Frontend Setup
 
 ```bash
 git clone <your-frontend-repo-url> sendit-frontend
@@ -188,7 +188,7 @@ ng serve
 
 ---
 
-## 🧪 Usage
+##  Usage
 
 1. Open `http://localhost:4200` in your browser.
 2. Register a new account.
@@ -198,7 +198,7 @@ ng serve
 
 ---
 
-## 👥 Contributing
+##  Contributing
 
 1. Fork the repository.
 2. Create a new feature branch:
@@ -215,12 +215,12 @@ ng serve
 4. Open a Pull Request.
 
 
-## 📄 License
+##  License
 
 This project is licensed under the **MIT License**. See the `LICENSE` file for details.
 
 ---
 
-## ❤️ Authors
+##  Authors
 
 **ParcelPilot Courier System** — Developed with passion by Mark Otwane.
