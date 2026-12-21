@@ -1,9 +1,9 @@
-#  ParcelPilot Courier System
+#  ParcelPilot Courier System.
 
 ParcelPilot is a full-stack courier management platform built to streamline parcel delivery operations for individuals and administrators. Designed with modern web technologies, it provides a seamless user experience for managing parcel orders, real-time delivery tracking, and notifications.
 
 
-##  Project Overview
+##  Project Overview.
 
 **ParcelPilot** offers a robust set of features to improve transparency, efficiency, and user engagement in courier services.
 It consists of:
