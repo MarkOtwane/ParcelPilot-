@@ -13,8 +13,6 @@ It consists of:
 * A responsive frontend with maps, image uploads, and dynamic feedback.
 * A scalable backend supporting secure APIs, file handling, and background email/SMS services.
 
-##  Features
-
 ###  User Features
 
 * **Secure Authentication:** Register and login with JWT-based auth.
